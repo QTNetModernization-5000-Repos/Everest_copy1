@@ -4,15 +4,8 @@ A simple .NET Framework library
 
 ## Notes
 
-MSBuild.exe is installed here:
-```
-C:\"Program Files (x86)"\"Microsoft Visual Studio"\2022\BuildTools\MSBuild\Current\Bin\MSBuild.exe
-```
-
-build for release:
-```
-C:\"Program Files (x86)"\"Microsoft Visual Studio"\2022\BuildTools\MSBuild\Current\Bin\MSBuild.exe Everest\Everest.csproj /p:Configuration=Release
-```
+dotnet build -c Release -f net48
+dotnet build -c Release -f net8.0
 
 run console App:
 ```
