@@ -1,8 +1,9 @@
 using System;
-using Fuji;
-using Matterhorn;
-class Everest{
+using AWS.Horizon.Fuji;
+using AWS.Horizon.Matterhorn;
 
+class Everest
+{
     public static bool Check(string str)
     {
         FujiLibrary fuji = new FujiLibrary();
