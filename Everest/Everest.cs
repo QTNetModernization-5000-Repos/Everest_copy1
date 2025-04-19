@@ -1,12 +1,12 @@
 using System;
-using Fuji = AWS.Horizon.Fuji;
-using Matterhorn = AWS.Horizon.Matterhorn;
+using Fuji;
+using Matterhorn;
 class Everest{
 
     public static bool Check(string str)
     {
-        var fuji = new Fuji.Fuji();
-        var matterhorn = new Matterhorn.Matterhorn();
+        var fuji = new FujiLibrary();
+        var matterhorn = new MatterhornLibrary();
         return fuji.Check(str) || matterhorn.Check(str) || str == "everest";
     }
     
