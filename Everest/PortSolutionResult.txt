@@ -3,11 +3,8 @@ References
 ==========
 <global namespace>
 System
-System.Reflection
-System.Runtime.InteropServices
 Fuji
 Matterhorn
-System.Runtime.CompilerServices
 project.all
 
 ===============
@@ -35,24 +32,6 @@ Upgrade packages:
 ---------------------------
 Action packages:
 ---------------------------
----------------------------
-Executed Actions for file: Project
----------------------------
-
-Action Type: Project
-Action Name: ArchiveFiles
-Action Value: BundleConfig.cs,FilterConfig.cs,RouteConfig.cs,WebApiConfig.cs,global.asax.cs,global.asax,AssemblyInfo.cs,packages.config
-Times Run: 1
-Executions With Error: 0
-Invalid Executions: 0
-
-Action Type: ProjectFile
-Action Name: MigrateProjectFile
-Action Value: 
-Times Run: 1
-Executions With Error: 0
-Invalid Executions: 0
-
 
 ----------------------
 Showing results for: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/Everest/AWS.Horizon.Everest.csproj
@@ -71,24 +50,6 @@ Upgrade packages:
 ---------------------------
 Action packages:
 ---------------------------
----------------------------
-Executed Actions for file: Project
----------------------------
-
-Action Type: Project
-Action Name: ArchiveFiles
-Action Value: BundleConfig.cs,FilterConfig.cs,RouteConfig.cs,WebApiConfig.cs,global.asax.cs,global.asax,AssemblyInfo.cs,packages.config
-Times Run: 1
-Executions With Error: 0
-Invalid Executions: 0
-
-Action Type: ProjectFile
-Action Name: MigrateProjectFile
-Action Value: 
-Times Run: 1
-Executions With Error: 0
-Invalid Executions: 0
-
 
 
 ===========
