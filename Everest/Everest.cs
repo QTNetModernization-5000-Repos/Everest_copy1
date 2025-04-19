@@ -6,7 +6,7 @@ class Everest{
     public static bool Check(string str)
     {
         var fuji = new FujiLibrary();
-        var matterhorn = new MatterhornLibrary();
+        var matterhorn = new Matterhorn();
         return fuji.Check(str) || matterhorn.Check(str) || str == "everest";
     }
     
