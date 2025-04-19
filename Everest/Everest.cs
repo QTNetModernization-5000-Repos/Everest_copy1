@@ -5,7 +5,7 @@ class Everest{
 
     public static bool Check(string str)
     {
-        var fuji = new FujiLibrary();
+        var fuji = new AWS.Horizon.Fuji.FujiLibrary();
         var matterhorn = new MatterhornLibrary();
         return fuji.Check(str) || matterhorn.Check(str) || str == "everest";
     }
