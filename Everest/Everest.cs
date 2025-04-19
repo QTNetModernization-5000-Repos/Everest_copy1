@@ -1,5 +1,5 @@
 using System;
-using Fuji;
+using AWS.Horizon.Fuji;
 using Matterhorn;
 class Everest{
 
