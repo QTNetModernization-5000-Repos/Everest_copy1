@@ -1,6 +1,6 @@
 using System;
-using AWS.Horizon.Fuji;
-using AWS.Horizon.Matterhorn;
+using Fuji;
+using Matterhorn;
 class Everest{
 
     public static bool Check(string str)
