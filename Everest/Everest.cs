@@ -1,24 +1,28 @@
 using System;
-using Fuji;
-using Matterhorn;
-class Everest{
+using AWS.Horizon.Fuji;
+using AWS.Horizon.Matterhorn;
 
-    public static bool Check(string str)
+namespace Everest
+{
+    class Program
     {
-        var fuji = new FujiLibrary();
-        var matterhorn = new MatterhornLibrary();
-        return fuji.Check(str) || matterhorn.Check(str) || str == "everest";
-    }
-    
-    static void Main(string[] args)
-    {
-        if (args.Length > 0)
+        public static bool Check(string str)
         {
-            Console.WriteLine("Check: " + Check(args[0]));
+            var fuji = new Fuji();
+            var matterhorn = new Matterhorn();
+            return fuji.Check(str) || matterhorn.Check(str) || str == "everest";
         }
-        else
+
+        static void Main(string[] args)
         {
-            Console.WriteLine("Please provide an input.");
+            if (args.Length > 0)
+            {
+                Console.WriteLine("Check: " + Check(args[0]));
+            }
+            else
+            {
+                Console.WriteLine("Please provide an input.");
+            }
         }
     }
 }
